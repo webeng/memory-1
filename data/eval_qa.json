@@ -1,0 +1,352 @@
+[
+  {
+    "question": "What do we know about Juan from their recent activity?",
+    "answers": [
+      "Juan played an AI quiz for 15 minutes and scored 9/10."
+    ],
+    "memory_id": 1
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "Artificial Intelligence"
+    ],
+    "memory_id": 1
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "15 minutes"
+    ],
+    "memory_id": 1
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "9 out of 10"
+    ],
+    "memory_id": 1
+  },
+  {
+    "question": "What do we know about Juan from their recent activity?",
+    "answers": [
+      "Juan is interested in electric vehicles and compared LFP vs NMC batteries for cold-weather range."
+    ],
+    "memory_id": 2
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "electric vehicles"
+    ],
+    "memory_id": 2
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "LFP vs NMC batteries"
+    ],
+    "memory_id": 2
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "cold-weather range"
+    ],
+    "memory_id": 2
+  },
+  {
+    "question": "What do we know about Juan from their recent activity?",
+    "answers": [
+      "Juan bookmarked an article about Python async programming and shared it with a colleague."
+    ],
+    "memory_id": 3
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "Python"
+    ],
+    "memory_id": 3
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "async programming"
+    ],
+    "memory_id": 3
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "bookmarked"
+    ],
+    "memory_id": 3
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "shared"
+    ],
+    "memory_id": 3
+  },
+  {
+    "question": "What do we know about Maria from their recent activity?",
+    "answers": [
+      "Maria spent 20 minutes on a climate change quiz and scored 8/10."
+    ],
+    "memory_id": 4
+  },
+  {
+    "question": "Name one specific fact about Maria.",
+    "answers": [
+      "climate change"
+    ],
+    "memory_id": 4
+  },
+  {
+    "question": "Name one specific fact about Maria.",
+    "answers": [
+      "20 minutes"
+    ],
+    "memory_id": 4
+  },
+  {
+    "question": "Name one specific fact about Maria.",
+    "answers": [
+      "8 out of 10"
+    ],
+    "memory_id": 4
+  },
+  {
+    "question": "What do we know about Maria from their recent activity?",
+    "answers": [
+      "Maria asked about best practices for remote team stand-ups and liked the answer."
+    ],
+    "memory_id": 5
+  },
+  {
+    "question": "Name one specific fact about Maria.",
+    "answers": [
+      "remote work"
+    ],
+    "memory_id": 5
+  },
+  {
+    "question": "Name one specific fact about Maria.",
+    "answers": [
+      "stand-ups"
+    ],
+    "memory_id": 5
+  },
+  {
+    "question": "Name one specific fact about Maria.",
+    "answers": [
+      "liked the answer"
+    ],
+    "memory_id": 5
+  },
+  {
+    "question": "What do we know about Juan from their recent activity?",
+    "answers": [
+      "Juan played an AI quiz for 15 minutes and scored 9/10."
+    ],
+    "memory_id": 6
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "Artificial Intelligence"
+    ],
+    "memory_id": 6
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "15 minutes"
+    ],
+    "memory_id": 6
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "9 out of 10"
+    ],
+    "memory_id": 6
+  },
+  {
+    "question": "What do we know about Juan from their recent activity?",
+    "answers": [
+      "Juan is interested in electric vehicles and compared LFP vs NMC batteries for cold-weather range."
+    ],
+    "memory_id": 7
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "electric vehicles"
+    ],
+    "memory_id": 7
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "LFP vs NMC batteries"
+    ],
+    "memory_id": 7
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "cold-weather range"
+    ],
+    "memory_id": 7
+  },
+  {
+    "question": "What do we know about Juan from their recent activity?",
+    "answers": [
+      "Juan bookmarked an article about Python async programming and shared it with a colleague."
+    ],
+    "memory_id": 8
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "Python"
+    ],
+    "memory_id": 8
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "async programming"
+    ],
+    "memory_id": 8
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "bookmarked"
+    ],
+    "memory_id": 8
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "shared"
+    ],
+    "memory_id": 8
+  },
+  {
+    "question": "What do we know about Maria from their recent activity?",
+    "answers": [
+      "Maria spent 20 minutes on a climate change quiz and scored 8/10."
+    ],
+    "memory_id": 9
+  },
+  {
+    "question": "Name one specific fact about Maria.",
+    "answers": [
+      "climate change"
+    ],
+    "memory_id": 9
+  },
+  {
+    "question": "Name one specific fact about Maria.",
+    "answers": [
+      "20 minutes"
+    ],
+    "memory_id": 9
+  },
+  {
+    "question": "Name one specific fact about Maria.",
+    "answers": [
+      "8 out of 10"
+    ],
+    "memory_id": 9
+  },
+  {
+    "question": "What do we know about Maria from their recent activity?",
+    "answers": [
+      "Maria asked about best practices for remote team stand-ups and liked the answer."
+    ],
+    "memory_id": 10
+  },
+  {
+    "question": "Name one specific fact about Maria.",
+    "answers": [
+      "remote work"
+    ],
+    "memory_id": 10
+  },
+  {
+    "question": "Name one specific fact about Maria.",
+    "answers": [
+      "stand-ups"
+    ],
+    "memory_id": 10
+  },
+  {
+    "question": "Name one specific fact about Maria.",
+    "answers": [
+      "liked the answer"
+    ],
+    "memory_id": 10
+  },
+  {
+    "question": "What do we know about Juan from their recent activity?",
+    "answers": [
+      "Juan played an AI quiz for 15 minutes and scored 9/10."
+    ],
+    "memory_id": 11
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "Artificial Intelligence"
+    ],
+    "memory_id": 11
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "15 minutes"
+    ],
+    "memory_id": 11
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "9 out of 10"
+    ],
+    "memory_id": 11
+  },
+  {
+    "question": "What do we know about Juan from their recent activity?",
+    "answers": [
+      "Juan is interested in electric vehicles and compared LFP vs NMC batteries for cold-weather range."
+    ],
+    "memory_id": 12
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "electric vehicles"
+    ],
+    "memory_id": 12
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "LFP vs NMC batteries"
+    ],
+    "memory_id": 12
+  },
+  {
+    "question": "Name one specific fact about Juan.",
+    "answers": [
+      "cold-weather range"
+    ],
+    "memory_id": 12
+  }
+]

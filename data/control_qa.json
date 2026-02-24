@@ -1,0 +1,1159 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "answers": [
+      "Paris"
+    ]
+  },
+  {
+    "question": "What is the capital of Germany?",
+    "answers": [
+      "Berlin"
+    ]
+  },
+  {
+    "question": "What is the capital of Spain?",
+    "answers": [
+      "Madrid"
+    ]
+  },
+  {
+    "question": "What is the capital of Italy?",
+    "answers": [
+      "Rome"
+    ]
+  },
+  {
+    "question": "What is the capital of the United Kingdom?",
+    "answers": [
+      "London"
+    ]
+  },
+  {
+    "question": "What is the largest planet in our solar system?",
+    "answers": [
+      "Jupiter"
+    ]
+  },
+  {
+    "question": "How many continents are there?",
+    "answers": [
+      "Seven",
+      "7"
+    ]
+  },
+  {
+    "question": "What is the chemical symbol for water?",
+    "answers": [
+      "H2O"
+    ]
+  },
+  {
+    "question": "Who wrote Romeo and Juliet?",
+    "answers": [
+      "William Shakespeare",
+      "Shakespeare"
+    ]
+  },
+  {
+    "question": "In what year did World War II end?",
+    "answers": [
+      "1945"
+    ]
+  },
+  {
+    "question": "What is the speed of light in vacuum approximately?",
+    "answers": [
+      "299,792 km/s",
+      "about 300,000 km/s"
+    ]
+  },
+  {
+    "question": "What is the smallest prime number?",
+    "answers": [
+      "Two",
+      "2"
+    ]
+  },
+  {
+    "question": "What planet is known as the Red Planet?",
+    "answers": [
+      "Mars"
+    ]
+  },
+  {
+    "question": "What is the longest river in the world?",
+    "answers": [
+      "The Nile",
+      "Nile"
+    ]
+  },
+  {
+    "question": "Who painted the Mona Lisa?",
+    "answers": [
+      "Leonardo da Vinci",
+      "Da Vinci"
+    ]
+  },
+  {
+    "question": "What is the boiling point of water in Celsius?",
+    "answers": [
+      "100",
+      "100 degrees"
+    ]
+  },
+  {
+    "question": "How many sides does a hexagon have?",
+    "answers": [
+      "Six",
+      "6"
+    ]
+  },
+  {
+    "question": "What is the capital of Japan?",
+    "answers": [
+      "Tokyo"
+    ]
+  },
+  {
+    "question": "What gas do plants absorb from the air?",
+    "answers": [
+      "Carbon dioxide",
+      "CO2"
+    ]
+  },
+  {
+    "question": "Who developed the theory of general relativity?",
+    "answers": [
+      "Albert Einstein",
+      "Einstein"
+    ]
+  },
+  {
+    "question": "What is the capital of Portugal?",
+    "answers": [
+      "Lisbon"
+    ]
+  },
+  {
+    "question": "What is the capital of Greece?",
+    "answers": [
+      "Athens"
+    ]
+  },
+  {
+    "question": "What is the capital of Russia?",
+    "answers": [
+      "Moscow"
+    ]
+  },
+  {
+    "question": "What is the capital of China?",
+    "answers": [
+      "Beijing"
+    ]
+  },
+  {
+    "question": "What is the capital of India?",
+    "answers": [
+      "New Delhi"
+    ]
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "answers": [
+      "Canberra"
+    ]
+  },
+  {
+    "question": "What is the capital of Brazil?",
+    "answers": [
+      "Brasília",
+      "Brasilia"
+    ]
+  },
+  {
+    "question": "What is the capital of Canada?",
+    "answers": [
+      "Ottawa"
+    ]
+  },
+  {
+    "question": "What is the capital of Egypt?",
+    "answers": [
+      "Cairo"
+    ]
+  },
+  {
+    "question": "What is the capital of South Africa?",
+    "answers": [
+      "Pretoria",
+      "Cape Town"
+    ]
+  },
+  {
+    "question": "How many days are in a leap year?",
+    "answers": [
+      "366",
+      "366 days"
+    ]
+  },
+  {
+    "question": "What is the freezing point of water in Celsius?",
+    "answers": [
+      "0",
+      "Zero"
+    ]
+  },
+  {
+    "question": "What is the chemical symbol for gold?",
+    "answers": [
+      "Au"
+    ]
+  },
+  {
+    "question": "What is the chemical symbol for iron?",
+    "answers": [
+      "Fe"
+    ]
+  },
+  {
+    "question": "Who wrote Hamlet?",
+    "answers": [
+      "William Shakespeare",
+      "Shakespeare"
+    ]
+  },
+  {
+    "question": "What is the largest ocean on Earth?",
+    "answers": [
+      "Pacific",
+      "Pacific Ocean"
+    ]
+  },
+  {
+    "question": "How many bones are in the adult human body?",
+    "answers": [
+      "206",
+      "206 bones"
+    ]
+  },
+  {
+    "question": "What is the tallest mammal?",
+    "answers": [
+      "Giraffe"
+    ]
+  },
+  {
+    "question": "What country is the Eiffel Tower in?",
+    "answers": [
+      "France"
+    ]
+  },
+  {
+    "question": "What is the main gas in Earth's atmosphere?",
+    "answers": [
+      "Nitrogen",
+      "N2"
+    ]
+  },
+  {
+    "question": "How many planets are in our solar system?",
+    "answers": [
+      "Eight",
+      "8"
+    ]
+  },
+  {
+    "question": "What is the smallest planet in our solar system?",
+    "answers": [
+      "Mercury"
+    ]
+  },
+  {
+    "question": "Who wrote Don Quixote?",
+    "answers": [
+      "Miguel de Cervantes",
+      "Cervantes"
+    ]
+  },
+  {
+    "question": "In what country did the Renaissance begin?",
+    "answers": [
+      "Italy"
+    ]
+  },
+  {
+    "question": "What is the square root of 144?",
+    "answers": [
+      "12"
+    ]
+  },
+  {
+    "question": "What is 15 times 15?",
+    "answers": [
+      "225"
+    ]
+  },
+  {
+    "question": "How many sides does a triangle have?",
+    "answers": [
+      "Three",
+      "3"
+    ]
+  },
+  {
+    "question": "How many sides does a pentagon have?",
+    "answers": [
+      "Five",
+      "5"
+    ]
+  },
+  {
+    "question": "What is the capital of Argentina?",
+    "answers": [
+      "Buenos Aires"
+    ]
+  },
+  {
+    "question": "What is the capital of Mexico?",
+    "answers": [
+      "Mexico City"
+    ]
+  },
+  {
+    "question": "What is the capital of South Korea?",
+    "answers": [
+      "Seoul"
+    ]
+  },
+  {
+    "question": "What language is spoken in Brazil?",
+    "answers": [
+      "Portuguese"
+    ]
+  },
+  {
+    "question": "What is the largest desert in the world?",
+    "answers": [
+      "Antarctica",
+      "Sahara"
+    ]
+  },
+  {
+    "question": "What organ pumps blood through the body?",
+    "answers": [
+      "Heart"
+    ]
+  },
+  {
+    "question": "What is the hardest natural substance on Earth?",
+    "answers": [
+      "Diamond"
+    ]
+  },
+  {
+    "question": "Who invented the telephone?",
+    "answers": [
+      "Alexander Graham Bell",
+      "Bell"
+    ]
+  },
+  {
+    "question": "What year did the Titanic sink?",
+    "answers": [
+      "1912"
+    ]
+  },
+  {
+    "question": "What is the capital of Turkey?",
+    "answers": [
+      "Ankara"
+    ]
+  },
+  {
+    "question": "What is the capital of Poland?",
+    "answers": [
+      "Warsaw"
+    ]
+  },
+  {
+    "question": "What is the capital of Sweden?",
+    "answers": [
+      "Stockholm"
+    ]
+  },
+  {
+    "question": "What is the capital of Norway?",
+    "answers": [
+      "Oslo"
+    ]
+  },
+  {
+    "question": "What is the capital of Finland?",
+    "answers": [
+      "Helsinki"
+    ]
+  },
+  {
+    "question": "What is the capital of the Netherlands?",
+    "answers": [
+      "Amsterdam"
+    ]
+  },
+  {
+    "question": "What is the capital of Belgium?",
+    "answers": [
+      "Brussels"
+    ]
+  },
+  {
+    "question": "What is the capital of Austria?",
+    "answers": [
+      "Vienna"
+    ]
+  },
+  {
+    "question": "What is the capital of Switzerland?",
+    "answers": [
+      "Bern"
+    ]
+  },
+  {
+    "question": "What is the capital of Ireland?",
+    "answers": [
+      "Dublin"
+    ]
+  },
+  {
+    "question": "What is the capital of Denmark?",
+    "answers": [
+      "Copenhagen"
+    ]
+  },
+  {
+    "question": "What is the capital of Czech Republic?",
+    "answers": [
+      "Prague"
+    ]
+  },
+  {
+    "question": "What is the capital of Hungary?",
+    "answers": [
+      "Budapest"
+    ]
+  },
+  {
+    "question": "What is the capital of Romania?",
+    "answers": [
+      "Bucharest"
+    ]
+  },
+  {
+    "question": "What is the capital of Israel?",
+    "answers": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "question": "What is the capital of Saudi Arabia?",
+    "answers": [
+      "Riyadh"
+    ]
+  },
+  {
+    "question": "What is the capital of the United Arab Emirates?",
+    "answers": [
+      "Abu Dhabi"
+    ]
+  },
+  {
+    "question": "What is the capital of Indonesia?",
+    "answers": [
+      "Jakarta"
+    ]
+  },
+  {
+    "question": "What is the capital of Thailand?",
+    "answers": [
+      "Bangkok"
+    ]
+  },
+  {
+    "question": "What is the capital of Vietnam?",
+    "answers": [
+      "Hanoi"
+    ]
+  },
+  {
+    "question": "What is the capital of the Philippines?",
+    "answers": [
+      "Manila"
+    ]
+  },
+  {
+    "question": "What is the capital of Nigeria?",
+    "answers": [
+      "Abuja"
+    ]
+  },
+  {
+    "question": "What is the capital of Kenya?",
+    "answers": [
+      "Nairobi"
+    ]
+  },
+  {
+    "question": "What is the capital of Morocco?",
+    "answers": [
+      "Rabat"
+    ]
+  },
+  {
+    "question": "What is the capital of Algeria?",
+    "answers": [
+      "Algiers"
+    ]
+  },
+  {
+    "question": "Who wrote 1984?",
+    "answers": [
+      "George Orwell",
+      "Orwell"
+    ]
+  },
+  {
+    "question": "Who wrote Pride and Prejudice?",
+    "answers": [
+      "Jane Austen",
+      "Austen"
+    ]
+  },
+  {
+    "question": "Who painted The Starry Night?",
+    "answers": [
+      "Vincent van Gogh",
+      "Van Gogh"
+    ]
+  },
+  {
+    "question": "Who painted The Scream?",
+    "answers": [
+      "Edvard Munch",
+      "Munch"
+    ]
+  },
+  {
+    "question": "What is the atomic number of carbon?",
+    "answers": [
+      "6"
+    ]
+  },
+  {
+    "question": "What is the atomic number of oxygen?",
+    "answers": [
+      "8"
+    ]
+  },
+  {
+    "question": "What is the chemical formula for table salt?",
+    "answers": [
+      "NaCl"
+    ]
+  },
+  {
+    "question": "What is the chemical formula for carbon dioxide?",
+    "answers": [
+      "CO2"
+    ]
+  },
+  {
+    "question": "How many legs does a spider have?",
+    "answers": [
+      "Eight",
+      "8"
+    ]
+  },
+  {
+    "question": "How many legs does an insect have?",
+    "answers": [
+      "Six",
+      "6"
+    ]
+  },
+  {
+    "question": "What is the largest land animal?",
+    "answers": [
+      "Elephant",
+      "African elephant"
+    ]
+  },
+  {
+    "question": "What is the fastest land animal?",
+    "answers": [
+      "Cheetah"
+    ]
+  },
+  {
+    "question": "What is the only mammal capable of sustained flight?",
+    "answers": [
+      "Bat",
+      "Bats"
+    ]
+  },
+  {
+    "question": "What planet is closest to the Sun?",
+    "answers": [
+      "Mercury"
+    ]
+  },
+  {
+    "question": "What is the largest moon of Saturn?",
+    "answers": [
+      "Titan"
+    ]
+  },
+  {
+    "question": "What galaxy is our solar system in?",
+    "answers": [
+      "Milky Way",
+      "The Milky Way"
+    ]
+  },
+  {
+    "question": "How many teeth does an adult human typically have?",
+    "answers": [
+      "32",
+      "32 teeth"
+    ]
+  },
+  {
+    "question": "What is the largest internal organ in the human body?",
+    "answers": [
+      "Liver"
+    ]
+  },
+  {
+    "question": "What vitamin do we get from sunlight?",
+    "answers": [
+      "Vitamin D",
+      "D"
+    ]
+  },
+  {
+    "question": "What is the longest bone in the human body?",
+    "answers": [
+      "Femur",
+      "Thigh bone"
+    ]
+  },
+  {
+    "question": "In what year did World War I begin?",
+    "answers": [
+      "1914"
+    ]
+  },
+  {
+    "question": "Who was the first person to walk on the Moon?",
+    "answers": [
+      "Neil Armstrong",
+      "Armstrong"
+    ]
+  },
+  {
+    "question": "In what year did humans first land on the Moon?",
+    "answers": [
+      "1969"
+    ]
+  },
+  {
+    "question": "Who invented the light bulb?",
+    "answers": [
+      "Thomas Edison",
+      "Edison"
+    ]
+  },
+  {
+    "question": "What is the capital of Iceland?",
+    "answers": [
+      "Reykjavik"
+    ]
+  },
+  {
+    "question": "What is the capital of New Zealand?",
+    "answers": [
+      "Wellington"
+    ]
+  },
+  {
+    "question": "What is the capital of Singapore?",
+    "answers": [
+      "Singapore"
+    ]
+  },
+  {
+    "question": "What is the capital of Malaysia?",
+    "answers": [
+      "Kuala Lumpur"
+    ]
+  },
+  {
+    "question": "What is the capital of Pakistan?",
+    "answers": [
+      "Islamabad"
+    ]
+  },
+  {
+    "question": "What is the capital of Bangladesh?",
+    "answers": [
+      "Dhaka"
+    ]
+  },
+  {
+    "question": "What is the capital of Iran?",
+    "answers": [
+      "Tehran"
+    ]
+  },
+  {
+    "question": "What is the capital of Iraq?",
+    "answers": [
+      "Baghdad"
+    ]
+  },
+  {
+    "question": "What is pi approximately equal to?",
+    "answers": [
+      "3.14159",
+      "3.14"
+    ]
+  },
+  {
+    "question": "What is the sum of angles in a triangle?",
+    "answers": [
+      "180 degrees",
+      "180"
+    ]
+  },
+  {
+    "question": "What is the area of a circle formula?",
+    "answers": [
+      "Pi r squared",
+      "πr²"
+    ]
+  },
+  {
+    "question": "How many grams are in a kilogram?",
+    "answers": [
+      "1000",
+      "1000 grams"
+    ]
+  },
+  {
+    "question": "How many centimeters are in a meter?",
+    "answers": [
+      "100",
+      "100 cm"
+    ]
+  },
+  {
+    "question": "What is absolute zero in Celsius?",
+    "answers": [
+      "-273.15",
+      "Minus 273.15"
+    ]
+  },
+  {
+    "question": "What is the speed of sound in air at sea level approximately?",
+    "answers": [
+      "343 m/s",
+      "about 340 m/s"
+    ]
+  },
+  {
+    "question": "Who discovered penicillin?",
+    "answers": [
+      "Alexander Fleming",
+      "Fleming"
+    ]
+  },
+  {
+    "question": "Who proposed the theory of evolution by natural selection?",
+    "answers": [
+      "Charles Darwin",
+      "Darwin"
+    ]
+  },
+  {
+    "question": "What is the largest continent by area?",
+    "answers": [
+      "Asia"
+    ]
+  },
+  {
+    "question": "What is the smallest continent?",
+    "answers": [
+      "Australia"
+    ]
+  },
+  {
+    "question": "What is the deepest ocean trench?",
+    "answers": [
+      "Mariana Trench",
+      "Mariana"
+    ]
+  },
+  {
+    "question": "What is the largest mammal on Earth?",
+    "answers": [
+      "Blue whale"
+    ]
+  },
+  {
+    "question": "What country has the most population?",
+    "answers": [
+      "India",
+      "China"
+    ]
+  },
+  {
+    "question": "What is the largest country by area?",
+    "answers": [
+      "Russia"
+    ]
+  },
+  {
+    "question": "What is the smallest country in the world?",
+    "answers": [
+      "Vatican City",
+      "Vatican"
+    ]
+  },
+  {
+    "question": "How many strings does a standard guitar have?",
+    "answers": [
+      "Six",
+      "6"
+    ]
+  },
+  {
+    "question": "How many keys does a standard piano have?",
+    "answers": [
+      "88",
+      "88 keys"
+    ]
+  },
+  {
+    "question": "What is the capital of Colombia?",
+    "answers": [
+      "Bogotá",
+      "Bogota"
+    ]
+  },
+  {
+    "question": "What is the capital of Chile?",
+    "answers": [
+      "Santiago"
+    ]
+  },
+  {
+    "question": "What is the capital of Peru?",
+    "answers": [
+      "Lima"
+    ]
+  },
+  {
+    "question": "What is the capital of Cuba?",
+    "answers": [
+      "Havana"
+    ]
+  },
+  {
+    "question": "What is the capital of Venezuela?",
+    "answers": [
+      "Caracas"
+    ]
+  },
+  {
+    "question": "What is the capital of Ukraine?",
+    "answers": [
+      "Kyiv",
+      "Kiev"
+    ]
+  },
+  {
+    "question": "What is the capital of Croatia?",
+    "answers": [
+      "Zagreb"
+    ]
+  },
+  {
+    "question": "What is the capital of Serbia?",
+    "answers": [
+      "Belgrade"
+    ]
+  },
+  {
+    "question": "What is the capital of Bulgaria?",
+    "answers": [
+      "Sofia"
+    ]
+  },
+  {
+    "question": "What is the capital of Slovenia?",
+    "answers": [
+      "Ljubljana"
+    ]
+  },
+  {
+    "question": "What is the capital of Slovakia?",
+    "answers": [
+      "Bratislava"
+    ]
+  },
+  {
+    "question": "What is the capital of Estonia?",
+    "answers": [
+      "Tallinn"
+    ]
+  },
+  {
+    "question": "What is the capital of Latvia?",
+    "answers": [
+      "Riga"
+    ]
+  },
+  {
+    "question": "What is the capital of Lithuania?",
+    "answers": [
+      "Vilnius"
+    ]
+  },
+  {
+    "question": "What is the capital of Belarus?",
+    "answers": [
+      "Minsk"
+    ]
+  },
+  {
+    "question": "What is the capital of Kazakhstan?",
+    "answers": [
+      "Nur-Sultan",
+      "Astana"
+    ]
+  },
+  {
+    "question": "What is the capital of Uzbekistan?",
+    "answers": [
+      "Tashkent"
+    ]
+  },
+  {
+    "question": "What is the capital of Afghanistan?",
+    "answers": [
+      "Kabul"
+    ]
+  },
+  {
+    "question": "What is the capital of Nepal?",
+    "answers": [
+      "Kathmandu"
+    ]
+  },
+  {
+    "question": "What is the capital of Sri Lanka?",
+    "answers": [
+      "Colombo"
+    ]
+  },
+  {
+    "question": "What is the capital of Myanmar?",
+    "answers": [
+      "Naypyidaw",
+      "Naypyitaw"
+    ]
+  },
+  {
+    "question": "What is the capital of Cambodia?",
+    "answers": [
+      "Phnom Penh"
+    ]
+  },
+  {
+    "question": "What is the capital of Laos?",
+    "answers": [
+      "Vientiane"
+    ]
+  },
+  {
+    "question": "What is the capital of Mongolia?",
+    "answers": [
+      "Ulaanbaatar"
+    ]
+  },
+  {
+    "question": "What is the capital of Taiwan?",
+    "answers": [
+      "Taipei"
+    ]
+  },
+  {
+    "question": "What is the capital of Hong Kong?",
+    "answers": [
+      "Hong Kong"
+    ]
+  },
+  {
+    "question": "What is the capital of Ethiopia?",
+    "answers": [
+      "Addis Ababa"
+    ]
+  },
+  {
+    "question": "What is the capital of Tanzania?",
+    "answers": [
+      "Dodoma"
+    ]
+  },
+  {
+    "question": "What is the capital of Uganda?",
+    "answers": [
+      "Kampala"
+    ]
+  },
+  {
+    "question": "What is the capital of Ghana?",
+    "answers": [
+      "Accra"
+    ]
+  },
+  {
+    "question": "What is the capital of Senegal?",
+    "answers": [
+      "Dakar"
+    ]
+  },
+  {
+    "question": "What is the capital of Tunisia?",
+    "answers": [
+      "Tunis"
+    ]
+  },
+  {
+    "question": "What is the capital of Libya?",
+    "answers": [
+      "Tripoli"
+    ]
+  },
+  {
+    "question": "What is the capital of Sudan?",
+    "answers": [
+      "Khartoum"
+    ]
+  },
+  {
+    "question": "What is the capital of Zimbabwe?",
+    "answers": [
+      "Harare"
+    ]
+  },
+  {
+    "question": "What is the capital of South Sudan?",
+    "answers": [
+      "Juba"
+    ]
+  },
+  {
+    "question": "What is the capital of Angola?",
+    "answers": [
+      "Luanda"
+    ]
+  },
+  {
+    "question": "What is the capital of Mozambique?",
+    "answers": [
+      "Maputo"
+    ]
+  },
+  {
+    "question": "What is the capital of Zambia?",
+    "answers": [
+      "Lusaka"
+    ]
+  },
+  {
+    "question": "What is the capital of Botswana?",
+    "answers": [
+      "Gaborone"
+    ]
+  },
+  {
+    "question": "What is the capital of Namibia?",
+    "answers": [
+      "Windhoek"
+    ]
+  },
+  {
+    "question": "What is the capital of Madagascar?",
+    "answers": [
+      "Antananarivo"
+    ]
+  },
+  {
+    "question": "What is the capital of Cameroon?",
+    "answers": [
+      "Yaoundé",
+      "Yaounde"
+    ]
+  },
+  {
+    "question": "What is the capital of Ivory Coast?",
+    "answers": [
+      "Yamoussoukro",
+      "Abidjan"
+    ]
+  },
+  {
+    "question": "What is the capital of Mali?",
+    "answers": [
+      "Bamako"
+    ]
+  },
+  {
+    "question": "What is the capital of Niger?",
+    "answers": [
+      "Niamey"
+    ]
+  },
+  {
+    "question": "What is the capital of Burkina Faso?",
+    "answers": [
+      "Ouagadougou"
+    ]
+  },
+  {
+    "question": "What is the capital of Chad?",
+    "answers": [
+      "N'Djamena",
+      "Ndjamena"
+    ]
+  },
+  {
+    "question": "What is the capital of Somalia?",
+    "answers": [
+      "Mogadishu"
+    ]
+  },
+  {
+    "question": "What is the capital of Rwanda?",
+    "answers": [
+      "Kigali"
+    ]
+  },
+  {
+    "question": "What is the capital of Malawi?",
+    "answers": [
+      "Lilongwe"
+    ]
+  }
+]

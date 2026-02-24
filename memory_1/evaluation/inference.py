@@ -2,6 +2,7 @@
 
 import json
 from pathlib import Path
+from typing import Any
 
 from memory_1.config import OUTPUT_DIR
 from memory_1.data.loaders import load_kaggle_data, load_qa_pairs
@@ -11,6 +12,81 @@ from memory_1.retrieval.retriever import retriever
 
 
 INVALID_ANSWER_CUES = ["the passage does not", "i cannot", "context does not", "cannot be"]
+
+
+def _load_gemma(
+    base_only: bool = False,
+    checkpoint_path: Path | str | None = None,
+    *,
+    dtype: str = "bfloat16",
+    enable_lora: bool = True,
+    lora_rank: int = 4,
+) -> Any:
+    """Load Gemma: base preset, optionally load fine-tuned checkpoint.
+
+    Uses bfloat16 by default to reduce GPU memory. Matches kaggle-docs-qa: PyTorch
+    backend + XLA mem fraction; optional LoRA (freezes backbone, adds adapters).
+    """
+    import os
+    # Must be set before first keras/keras_nlp import (matches kaggle-docs-qa notebook)
+    os.environ["KERAS_BACKEND"] = "torch"
+    os.environ.setdefault("XLA_PYTHON_CLIENT_MEM_FRACTION", "1.00")
+    import keras_nlp
+    gemma_lm = keras_nlp.models.GemmaCausalLM.from_preset(
+        "gemma_instruct_2b_en",
+        dtype=dtype,
+    )
+    if enable_lora:
+        gemma_lm.backbone.enable_lora(rank=lora_rank)
+    if not base_only and checkpoint_path:
+        path = Path(checkpoint_path)
+        if path.exists():
+            gemma_lm.load(str(path))
+    return gemma_lm
+
+
+def run_qa_inference(
+    qa_data: list[dict],
+    gemma_lm: Any = None,
+    checkpoint_path: Path | str | None = None,
+    max_samples: int | None = None,
+) -> list[dict]:
+    """Run Gemma on QA pairs (no RAG). For memory recall and control set evaluation.
+
+    qa_data: list of {question, answers: list[str]}.
+    gemma_lm: optional pre-loaded model; if None, loads base or checkpoint_path.
+    checkpoint_path: if set and gemma_lm is None, load this checkpoint after base.
+    max_samples: cap number of samples (None = all).
+
+    Returns list of {question, ground_truths, predicted_answer}.
+    """
+    data = [s for s in qa_data if "question" in s and "answers" in s]
+    if max_samples is not None:
+        data = data[:max_samples]
+    if not data:
+        return []
+
+    if gemma_lm is None:
+        gemma_lm = _load_gemma(base_only=(checkpoint_path is None), checkpoint_path=checkpoint_path)
+
+    predictions = []
+    for eval_sample in data:
+        x_instruction = (
+            f"'{eval_sample['question']}' - Be concise with the answer. Ideally one sentence."
+        )
+        prompt = f"Instruction:\n{x_instruction}\n\nResponse:\n"
+        gemma_response = gemma_lm.generate(prompt, max_length=1024)
+
+        if "Response:" not in gemma_response:
+            continue
+        y_predicted = gemma_response.split("Response:")[-1].strip()
+
+        predictions.append({
+            "question": eval_sample["question"],
+            "ground_truths": list(eval_sample["answers"]),
+            "predicted_answer": y_predicted,
+        })
+    return predictions
 
 
 def inference(

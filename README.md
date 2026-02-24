@@ -37,6 +37,35 @@ python scripts/run_pipeline.py retrieve  # retrieve passages (--algo levenshtein
 python scripts/run_pipeline.py eval      # run inference and ColBERT evaluation
 ```
 
+### Memory-Settling Experiment (Phase 1)
+
+Fine-tune Gemma on **user memory logs only**, then evaluate recall on QA derived from the same memories and measure catastrophic forgetting on a control set.
+
+1. **Get experiment data** (pick one):
+   - **From askpandi DB** (run from `askpandi_api` with `FLASK_ENV` and DB configured):
+     ```bash
+     python scripts/export_memory_experiment_data.py --output-dir /path/to/memory-1/data --include-control
+     ```
+     Writes `memory_logs.jsonl`, `eval_qa.json`, and `control_qa.json`.
+   - **Demo data (no DB):** generate synthetic `memory_logs.jsonl` and `eval_qa.json`:
+     ```bash
+     python scripts/generate_demo_memory_data.py --output-dir ./data --num-memories 15
+     ```
+     Use with existing `data/control_qa.json` (or run askpandi export with `--control-only` to create it).
+
+2. **Run in memory-1** (set `DATA_DIR` to the same directory if not using `data/`):
+   ```bash
+   python scripts/run_pipeline.py baseline       # base Gemma on eval + control QA
+   python scripts/run_pipeline.py train-memory   # fine-tune on memory logs only
+   python scripts/run_pipeline.py eval-recall   # FT model on eval + control; Memory Recall Score + Forgetting Index
+   ```
+   Or run the full loop in one go:
+   ```bash
+   python scripts/run_pipeline.py experiment --epochs 1 --batch-size 2
+   ```
+
+   Metrics: **Accuracy** (EM after normalisation), **Token F1**, and **Forgetting Index** (control accuracy drop after FT).
+
 ## GPU
 
 Gemma 2B fine-tuning needs ~9GB+ GPU memory. BERT embeddings can run on CPU.
@@ -53,6 +82,22 @@ pip install kaggle
 
 ./scripts/push_to_kaggle.sh memory-1 "update"
 ```
+
+### Publishing the memory-experiment dataset (for Kaggle notebooks)
+
+Builds a dataset with `memory_logs.jsonl`, `eval_qa.json`, and `control_qa.json`. If the first two are missing, demo data is generated automatically.
+
+```bash
+# Ensure data/ has the three files (or run generate_demo_memory_data.py first)
+./scripts/push_memory_experiment_to_kaggle.sh pandi-memory-experiment "initial"
+```
+
+You can pass credentials via env vars instead of `~/.kaggle/kaggle.json`:
+```bash
+KAGGLE_USERNAME=your_username KAGGLE_KEY=your_api_key ./scripts/push_memory_experiment_to_kaggle.sh pandi-memory-experiment "initial"
+```
+
+In a Kaggle notebook, add the dataset and set `os.environ["DATA_DIR"] = "/kaggle/input/pandi-memory-experiment"` (or add its contents to `memory-1`’s `data/` and use the `memory-1` dataset only).
 
 ### Add Data
 

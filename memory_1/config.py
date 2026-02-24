@@ -11,6 +11,11 @@ LORA_RANK = 4
 SCRAPED_DOCS_FILENAME = "spider_name_www.kaggle.com_1709943915_1.json"
 QA_PAIRS_FILENAME = "kaggle_qa_pairs.json"
 
+# Memory-settling experiment (Pandi user memories)
+MEMORY_LOGS_FILENAME = "memory_logs.jsonl"
+EVAL_QA_FILENAME = "eval_qa.json"
+CONTROL_QA_FILENAME = "control_qa.json"
+
 # Kaggle standard dataset slugs (used when auto-detecting)
 KAGGLE_SCRAPED_DOCS_SLUG = "kaggledocs"
 KAGGLE_QA_PAIRS_SLUG = "kaggle-ka-pairs"
@@ -24,13 +29,17 @@ def _is_kaggle_env() -> bool:
 
 def _get_data_dir() -> Path:
     """Get data directory (Kaggle or local)."""
+    # Explicit DATA_DIR (e.g. from notebook) always wins
+    env_data_dir = os.environ.get("DATA_DIR")
+    if env_data_dir:
+        return Path(env_data_dir).resolve()
     if _is_kaggle_env():
         # Newer Kaggle mounts datasets at /kaggle/input/datasets/<user>/<slug>
         datasets_dir = Path("/kaggle/input/datasets")
         if datasets_dir.exists():
             return datasets_dir
         return Path("/kaggle/input")
-    return Path(os.environ.get("DATA_DIR", "data")).resolve()
+    return Path("data").resolve()
 
 
 def _get_output_dir() -> Path:
@@ -87,6 +96,33 @@ def get_qa_pairs_path() -> Path:
     if explicit:
         return Path(explicit).resolve()
     return (data_dir / QA_PAIRS_FILENAME).resolve()
+
+
+def get_memory_logs_path() -> Path:
+    """Path to memory logs JSONL (training data for memory experiment)."""
+    data_dir = _get_data_dir()
+    explicit = os.environ.get("MEMORY_LOGS_PATH")
+    if explicit:
+        return Path(explicit).resolve()
+    return (data_dir / MEMORY_LOGS_FILENAME).resolve()
+
+
+def get_eval_qa_path() -> Path:
+    """Path to eval QA JSON (recall benchmark, not for training)."""
+    data_dir = _get_data_dir()
+    explicit = os.environ.get("EVAL_QA_PATH")
+    if explicit:
+        return Path(explicit).resolve()
+    return (data_dir / EVAL_QA_FILENAME).resolve()
+
+
+def get_control_qa_path() -> Path:
+    """Path to control QA JSON (general knowledge, for forgetting index)."""
+    data_dir = _get_data_dir()
+    explicit = os.environ.get("CONTROL_QA_PATH")
+    if explicit:
+        return Path(explicit).resolve()
+    return (data_dir / CONTROL_QA_FILENAME).resolve()
 
 
 # Export paths and flags (evaluated at import)
