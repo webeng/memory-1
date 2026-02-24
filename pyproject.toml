@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memory-1"
+version = "0.1.0"
+description = "Kaggle Docs QA: Fine-tuning Gemma + RAG + ColBERT + Evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "memory-1 contributors" }]
+keywords = ["kaggle", "qa", "gemma", "rag", "colbert", "llm"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+
+dependencies = [
+    "numpy",
+    "pandas",
+    "keras>=3.0",
+    "keras-nlp",
+    "torch",
+    "transformers",
+    "scipy",
+    "python-Levenshtein",
+    "nltk",
+    "beautifulsoup4",
+    "tqdm",
+    "scikit-learn",
+    "lxml",
+]
+
+[project.optional-dependencies]
+vertex = ["google-cloud-aiplatform"]
+
+[project.scripts]
+
+[tool.setuptools.packages.find]
+include = ["memory_1*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

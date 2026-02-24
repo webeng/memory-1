@@ -1,0 +1,13 @@
+numpy
+pandas
+keras>=3.0
+keras-nlp
+torch
+transformers
+scipy
+python-Levenshtein
+nltk
+beautifulsoup4
+tqdm
+scikit-learn
+lxml
