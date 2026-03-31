@@ -112,8 +112,8 @@ def cmd_baseline(args):
     pred_eval = run_qa_inference(eval_qa, gemma_lm=gemma_lm, max_samples=max_samples)
     pred_control = run_qa_inference(control_qa, gemma_lm=gemma_lm, max_samples=max_samples)
 
-    metrics_eval = compute_metrics(pred_eval) if pred_eval else {}
-    metrics_control = compute_metrics(pred_control) if pred_control else {}
+    metrics_eval = compute_metrics(pred_eval, gemma_lm=gemma_lm) if pred_eval else {}
+    metrics_control = compute_metrics(pred_control, gemma_lm=gemma_lm) if pred_control else {}
 
     out = {
         "eval": metrics_eval,
@@ -125,9 +125,9 @@ def cmd_baseline(args):
         json.dump(out, f, indent=2)
     print("Baseline (no FT)")
     if pred_eval:
-        print(f"  Eval QA:    accuracy={metrics_eval.get('accuracy', 0):.4f}  token_f1={metrics_eval.get('token_f1', 0):.4f}")
+        print(f"  Eval QA:    exact={metrics_eval.get('accuracy', 0):.4f}  contains={metrics_eval.get('contains_accuracy', 0):.4f}  token_f1={metrics_eval.get('token_f1', 0):.4f}  llm_judge={metrics_eval.get('llm_judge_accuracy', 0):.4f}")
     if pred_control:
-        print(f"  Control QA: accuracy={metrics_control.get('accuracy', 0):.4f}  token_f1={metrics_control.get('token_f1', 0):.4f}")
+        print(f"  Control QA: exact={metrics_control.get('accuracy', 0):.4f}  contains={metrics_control.get('contains_accuracy', 0):.4f}  token_f1={metrics_control.get('token_f1', 0):.4f}  llm_judge={metrics_control.get('llm_judge_accuracy', 0):.4f}")
     print(f"  Saved to {out_path}")
     return 0
 
@@ -156,8 +156,8 @@ def cmd_eval_recall(args):
     pred_eval = run_qa_inference(eval_qa, gemma_lm=gemma_lm, max_samples=max_samples)
     pred_control = run_qa_inference(control_qa, gemma_lm=gemma_lm, max_samples=max_samples)
 
-    metrics_eval = compute_metrics(pred_eval) if pred_eval else {}
-    metrics_control = compute_metrics(pred_control) if pred_control else {}
+    metrics_eval = compute_metrics(pred_eval, gemma_lm=gemma_lm) if pred_eval else {}
+    metrics_control = compute_metrics(pred_control, gemma_lm=gemma_lm) if pred_control else {}
 
     # Forgetting Index = control accuracy before FT - control accuracy after FT
     baseline_path = Path(OUTPUT_DIR) / "baseline_metrics.json"
@@ -172,9 +172,9 @@ def cmd_eval_recall(args):
 
     print("Post fine-tune")
     if pred_eval:
-        print(f"  Memory Recall (eval QA): accuracy={metrics_eval.get('accuracy', 0):.4f}  token_f1={metrics_eval.get('token_f1', 0):.4f}")
+        print(f"  Memory Recall (eval QA): exact={metrics_eval.get('accuracy', 0):.4f}  contains={metrics_eval.get('contains_accuracy', 0):.4f}  token_f1={metrics_eval.get('token_f1', 0):.4f}  llm_judge={metrics_eval.get('llm_judge_accuracy', 0):.4f}")
     if pred_control:
-        print(f"  Control QA:             accuracy={metrics_control.get('accuracy', 0):.4f}  token_f1={metrics_control.get('token_f1', 0):.4f}")
+        print(f"  Control QA:             exact={metrics_control.get('accuracy', 0):.4f}  contains={metrics_control.get('contains_accuracy', 0):.4f}  token_f1={metrics_control.get('token_f1', 0):.4f}  llm_judge={metrics_control.get('llm_judge_accuracy', 0):.4f}")
     if forgetting_index is not None:
         print(f"  Forgetting Index (control accuracy drop): {forgetting_index:.4f}")
     return 0
@@ -205,15 +205,15 @@ def cmd_experiment(args):
     gemma_lm = _load_gemma(base_only=True, checkpoint_path=None)
     pred_eval_base = run_qa_inference(eval_qa, gemma_lm=gemma_lm, max_samples=max_samples)
     pred_control_base = run_qa_inference(control_qa, gemma_lm=gemma_lm, max_samples=max_samples)
+    me = compute_metrics(pred_eval_base, gemma_lm=gemma_lm) if pred_eval_base else {}
+    mc = compute_metrics(pred_control_base, gemma_lm=gemma_lm) if pred_control_base else {}
     del gemma_lm
-    me = compute_metrics(pred_eval_base) if pred_eval_base else {}
-    mc = compute_metrics(pred_control_base) if pred_control_base else {}
     baseline_path = Path(OUTPUT_DIR) / "baseline_metrics.json"
     baseline_path.parent.mkdir(parents=True, exist_ok=True)
     with open(baseline_path, "w") as f:
         json.dump({"eval": me, "control": mc}, f, indent=2)
-    print(f"  Eval:   accuracy={me.get('accuracy', 0):.4f}  token_f1={me.get('token_f1', 0):.4f}")
-    print(f"  Control: accuracy={mc.get('accuracy', 0):.4f}  token_f1={mc.get('token_f1', 0):.4f}")
+    print(f"  Eval:   exact={me.get('accuracy', 0):.4f}  contains={me.get('contains_accuracy', 0):.4f}  token_f1={me.get('token_f1', 0):.4f}  llm_judge={me.get('llm_judge_accuracy', 0):.4f}")
+    print(f"  Control: exact={mc.get('accuracy', 0):.4f}  contains={mc.get('contains_accuracy', 0):.4f}  token_f1={mc.get('token_f1', 0):.4f}  llm_judge={mc.get('llm_judge_accuracy', 0):.4f}")
 
     # Step 1: Train on memory logs
     print("Step 1: Fine-tuning on memory logs")
@@ -229,12 +229,12 @@ def cmd_experiment(args):
     print("Step 2: Post FT evaluation")
     pred_eval_ft = run_qa_inference(eval_qa, gemma_lm=gemma, max_samples=max_samples)
     pred_control_ft = run_qa_inference(control_qa, gemma_lm=gemma, max_samples=max_samples)
-    me_ft = compute_metrics(pred_eval_ft) if pred_eval_ft else {}
-    mc_ft = compute_metrics(pred_control_ft) if pred_control_ft else {}
+    me_ft = compute_metrics(pred_eval_ft, gemma_lm=gemma) if pred_eval_ft else {}
+    mc_ft = compute_metrics(pred_control_ft, gemma_lm=gemma) if pred_control_ft else {}
     forgetting = (mc.get("accuracy", 0) - mc_ft.get("accuracy", 0)) if mc else None
 
-    print("  Memory Recall (eval):  accuracy={:.4f}  token_f1={:.4f}".format(me_ft.get("accuracy", 0), me_ft.get("token_f1", 0)))
-    print("  Control (post FT):     accuracy={:.4f}  token_f1={:.4f}".format(mc_ft.get("accuracy", 0), mc_ft.get("token_f1", 0)))
+    print("  Memory Recall (eval):  exact={:.4f}  contains={:.4f}  token_f1={:.4f}  llm_judge={:.4f}".format(me_ft.get("accuracy", 0), me_ft.get("contains_accuracy", 0), me_ft.get("token_f1", 0), me_ft.get("llm_judge_accuracy", 0)))
+    print("  Control (post FT):     exact={:.4f}  contains={:.4f}  token_f1={:.4f}  llm_judge={:.4f}".format(mc_ft.get("accuracy", 0), mc_ft.get("contains_accuracy", 0), mc_ft.get("token_f1", 0), mc_ft.get("llm_judge_accuracy", 0)))
     if forgetting is not None:
         print("  Forgetting Index:      {:.4f}".format(forgetting))
     print("Done.")

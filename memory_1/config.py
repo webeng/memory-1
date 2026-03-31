@@ -6,7 +6,48 @@ from pathlib import Path
 # Default constants
 MAX_SEQUENCE_LENGTH = 128
 TEXT_TO_TOKEN_FACTOR = 4
-GEMMA_PRESET = "gemma_instruct_2b_en"
+# Gemma model preset: override with env GEMMA_PRESET. Default is Gemma 3 270M instruct.
+# Gemma 2 (keras_nlp): use "gemma_instruct_2b_en". Gemma 3 (keras_hub): use any GEMMA_3_PRESETS below.
+GEMMA_PRESET = os.environ.get("GEMMA_PRESET", "gemma3_instruct_270m")
+
+# All Gemma 3 presets (Keras Hub). Sizes: 270M, 1B, 4B, 12B, 27B (+ specialized variants).
+GEMMA_3_PRESETS = (
+    # 270M
+    "gemma3_270m",
+    "gemma3_instruct_270m",
+    "function_gemma_instruct_270m",
+    # 1B
+    "gemma3_1b",
+    "gemma3_instruct_1b",
+    # 4B text-only
+    "gemma3_4b_text",
+    "gemma3_instruct_4b_text",
+    # 4B vision+text
+    "gemma3_4b",
+    "gemma3_instruct_4b",
+    # 4B specialized
+    "translategemma_4b_it",
+    "medgemma_4b",
+    "medgemma_instruct_4b",
+    "medgemma_1.5_instruct_4b",
+    # 12B text-only
+    "gemma3_12b_text",
+    "gemma3_instruct_12b_text",
+    # 12B vision+text
+    "gemma3_12b",
+    "gemma3_instruct_12b",
+    "translategemma_12b_it",
+    # 27B text-only
+    "gemma3_27b_text",
+    "gemma3_instruct_27b_text",
+    "medgemma_instruct_27b_text",
+    # 27B vision+text
+    "gemma3_27b",
+    "gemma3_instruct_27b",
+    "translategemma_27b_it",
+    "medgemma_instruct_27b",
+)
+
 LORA_RANK = 4
 SCRAPED_DOCS_FILENAME = "spider_name_www.kaggle.com_1709943915_1.json"
 QA_PAIRS_FILENAME = "kaggle_qa_pairs.json"

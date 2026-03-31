@@ -1,352 +1,2230 @@
 [
   {
-    "question": "What do we know about Juan from their recent activity?",
+    "question": "What specific detail is remembered about Joan FH Pando related to Role: AI Solution Architect?",
     "answers": [
-      "Juan played an AI quiz for 15 minutes and scored 9/10."
+      "Job alert for machine"
     ],
-    "memory_id": 1
+    "memory_id": [
+      1,
+      63
+    ],
+    "type": "multi"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Job alert for machine?",
     "answers": [
-      "Artificial Intelligence"
+      "Role: AI Solution Architect"
     ],
-    "memory_id": 1
+    "memory_id": [
+      1
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Job alert for machine? (variant 2)",
     "answers": [
-      "15 minutes"
+      "Role: Precision Medicine Data"
     ],
-    "memory_id": 1
+    "memory_id": [
+      1
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Job alert for machine? (variant 3)",
     "answers": [
-      "9 out of 10"
+      "Recipient: Joan Figuerola Hurtado"
     ],
-    "memory_id": 1
+    "memory_id": [
+      1,
+      32
+    ],
+    "type": "multi"
   },
   {
-    "question": "What do we know about Juan from their recent activity?",
+    "question": "What specific detail is remembered about Joan FH Pando related to Author: Linda Caroll (Medium)?",
     "answers": [
-      "Juan is interested in electric vehicles and compared LFP vs NMC batteries for cold-weather range."
+      "Article title: \"AI Threatens"
     ],
-    "memory_id": 2
+    "memory_id": [
+      2
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Article title: \"AI Threatens?",
     "answers": [
-      "electric vehicles"
+      "Author: Linda Caroll (Medium)"
     ],
-    "memory_id": 2
+    "memory_id": [
+      2
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Article title: \"AI Threatens? (variant 2)",
     "answers": [
-      "LFP vs NMC batteries"
+      "Displayed metrics in snippet:"
     ],
-    "memory_id": 2
+    "memory_id": [
+      2
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Used to convey upbeat,?",
     "answers": [
-      "cold-weather range"
+      "High-key lighting: bright frame"
     ],
-    "memory_id": 2
+    "memory_id": [
+      3
+    ],
+    "type": "single"
   },
   {
-    "question": "What do we know about Juan from their recent activity?",
+    "question": "What specific detail is remembered about Joan FH Pando related to High-key lighting: bright frame?",
     "answers": [
-      "Juan bookmarked an article about Python async programming and shared it with a colleague."
+      "Used to convey upbeat,"
     ],
-    "memory_id": 3
+    "memory_id": [
+      3
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to High-key lighting: bright frame? (variant 2)",
     "answers": [
-      "Python"
+      "User interactions: 2 views,"
     ],
-    "memory_id": 3
+    "memory_id": [
+      3
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Newsletter monitored 12 subreddits,?",
     "answers": [
-      "async programming"
+      "Topic: Claude Opus 4.6"
     ],
-    "memory_id": 3
+    "memory_id": [
+      4
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: Claude Opus 4.6?",
     "answers": [
-      "bookmarked"
+      "Newsletter monitored 12 subreddits,"
     ],
-    "memory_id": 3
+    "memory_id": [
+      4
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: Claude Opus 4.6? (variant 2)",
     "answers": [
-      "shared"
+      "Date range cited: 2/4/2026–2/5/2026"
     ],
-    "memory_id": 3
+    "memory_id": [
+      4
+    ],
+    "type": "single"
   },
   {
-    "question": "What do we know about Maria from their recent activity?",
+    "question": "What specific detail is remembered about Joan FH Pando related to User explicitly stated: no?",
     "answers": [
-      "Maria spent 20 minutes on a climate change quiz and scored 8/10."
+      "User requested 40% mechanical"
     ],
-    "memory_id": 4
+    "memory_id": [
+      5
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Maria.",
+    "question": "What specific detail is remembered about Joan FH Pando related to User requested 40% mechanical?",
     "answers": [
-      "climate change"
+      "User explicitly stated: no"
     ],
-    "memory_id": 4
+    "memory_id": [
+      5
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Maria.",
+    "question": "What specific detail is remembered about Joan FH Pando related to User requested 40% mechanical? (variant 2)",
     "answers": [
-      "20 minutes"
+      "Top picks mentioned: Keychron"
     ],
-    "memory_id": 4
+    "memory_id": [
+      5
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Maria.",
+    "question": "What specific detail is remembered about Joan FH Pando related to User requested 40% mechanical? (variant 3)",
     "answers": [
-      "8 out of 10"
+      "Key preferences: QMK/VIA firmware,"
     ],
-    "memory_id": 4
+    "memory_id": [
+      5
+    ],
+    "type": "single"
   },
   {
-    "question": "What do we know about Maria from their recent activity?",
+    "question": "What specific detail is remembered about Joan FH Pando related to MCP = Model Context?",
     "answers": [
-      "Maria asked about best practices for remote team stand-ups and liked the answer."
+      "User asked about MCPs"
     ],
-    "memory_id": 5
+    "memory_id": [
+      6
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Maria.",
+    "question": "What specific detail is remembered about Joan FH Pando related to User asked about MCPs?",
     "answers": [
-      "remote work"
+      "MCP = Model Context"
     ],
-    "memory_id": 5
+    "memory_id": [
+      6
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Maria.",
+    "question": "What specific detail is remembered about Joan FH Pando related to User asked about MCPs? (variant 2)",
     "answers": [
-      "stand-ups"
+      "User asked if MCPs"
     ],
-    "memory_id": 5
+    "memory_id": [
+      6
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Maria.",
+    "question": "What specific detail is remembered about Joan FH Pando related to User asked about MCPs? (variant 3)",
     "answers": [
-      "liked the answer"
+      "User asked how MCP"
     ],
-    "memory_id": 5
+    "memory_id": [
+      6
+    ],
+    "type": "single"
   },
   {
-    "question": "What do we know about Juan from their recent activity?",
+    "question": "What specific detail is remembered about Joan FH Pando related to User asked about MCPs? (variant 4)",
     "answers": [
-      "Juan played an AI quiz for 15 minutes and scored 9/10."
+      "Discussion referenced OpenAI Agents"
     ],
-    "memory_id": 6
+    "memory_id": [
+      6
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Ordered on February 01,?",
     "answers": [
-      "Artificial Intelligence"
+      "Order W1621347441"
     ],
-    "memory_id": 6
+    "memory_id": [
+      7
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Order W1621347441?",
     "answers": [
-      "15 minutes"
+      "Ordered on February 01,"
     ],
-    "memory_id": 6
+    "memory_id": [
+      7
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Order W1621347441? (variant 2)",
     "answers": [
-      "9 out of 10"
+      "Item: iPhone FineWoven Wallet"
     ],
-    "memory_id": 6
+    "memory_id": [
+      7
+    ],
+    "type": "single"
   },
   {
-    "question": "What do we know about Juan from their recent activity?",
+    "question": "What specific detail is remembered about Joan FH Pando related to Order W1621347441? (variant 3)",
     "answers": [
-      "Juan is interested in electric vehicles and compared LFP vs NMC batteries for cold-weather range."
+      "Pickup: Apple Store Edinburgh,"
     ],
-    "memory_id": 7
+    "memory_id": [
+      7
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Recipient: joanfihu@gmail.com?",
     "answers": [
-      "electric vehicles"
+      "Sender: Pandi Explorations <hello@askpandi.com>"
     ],
-    "memory_id": 7
+    "memory_id": [
+      8
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Sender: Pandi Explorations <hello@askpandi.com>?",
     "answers": [
-      "LFP vs NMC batteries"
+      "Recipient: joanfihu@gmail.com"
     ],
-    "memory_id": 7
+    "memory_id": [
+      8
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Sender: Pandi Explorations <hello@askpandi.com>? (variant 2)",
     "answers": [
-      "cold-weather range"
+      "Subject: 'Pandi whipped up"
     ],
-    "memory_id": 7
+    "memory_id": [
+      8
+    ],
+    "type": "single"
   },
   {
-    "question": "What do we know about Juan from their recent activity?",
+    "question": "What specific detail is remembered about Joan FH Pando related to Sender: Pandi Explorations <hello@askpandi.com>? (variant 3)",
     "answers": [
-      "Juan bookmarked an article about Python async programming and shared it with a colleague."
+      "Promotional / product email"
     ],
-    "memory_id": 8
+    "memory_id": [
+      8
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Speaker: Ursula Martin?",
     "answers": [
-      "Python"
+      "Title: 'Will machines change"
     ],
-    "memory_id": 8
+    "memory_id": [
+      9
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Title: 'Will machines change?",
     "answers": [
-      "async programming"
+      "Speaker: Ursula Martin"
     ],
-    "memory_id": 8
+    "memory_id": [
+      9
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Title: 'Will machines change? (variant 2)",
     "answers": [
-      "bookmarked"
+      "Date/time: 14:00 Monday 19"
     ],
-    "memory_id": 8
+    "memory_id": [
+      9
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Title: 'Will machines change? (variant 3)",
     "answers": [
-      "shared"
+      "Location: Informatics Forum room"
     ],
-    "memory_id": 8
+    "memory_id": [
+      9
+    ],
+    "type": "single"
   },
   {
-    "question": "What do we know about Maria from their recent activity?",
+    "question": "What specific detail is remembered about Joan FH Pando related to Total attention_time_feed: 55s (11?",
     "answers": [
-      "Maria spent 20 minutes on a climate change quiz and scored 8/10."
+      "Viewed on 2026-02-17 11:00"
     ],
-    "memory_id": 9
+    "memory_id": [
+      10
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Maria.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed on 2026-02-17 11:00?",
     "answers": [
-      "climate change"
+      "Total attention_time_feed: 55s (11"
     ],
-    "memory_id": 9
+    "memory_id": [
+      10
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Maria.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed on 2026-02-17 11:00? (variant 2)",
     "answers": [
-      "20 minutes"
+      "Product: Olivea Premium Organic"
     ],
-    "memory_id": 9
+    "memory_id": [
+      10
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Maria.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed on 2026-02-17 11:00? (variant 3)",
     "answers": [
-      "8 out of 10"
+      "Claim: 600+ mg/kg polyphenols"
     ],
-    "memory_id": 9
+    "memory_id": [
+      10
+    ],
+    "type": "single"
   },
   {
-    "question": "What do we know about Maria from their recent activity?",
+    "question": "What specific detail is remembered about Joan FH Pando related to Company: irentos?",
     "answers": [
-      "Maria asked about best practices for remote team stand-ups and liked the answer."
+      "Job title: Chief Technology"
     ],
-    "memory_id": 10
+    "memory_id": [
+      11
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Maria.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Job title: Chief Technology?",
     "answers": [
-      "remote work"
+      "Company: irentos"
     ],
-    "memory_id": 10
+    "memory_id": [
+      11
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Maria.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Job title: Chief Technology? (variant 2)",
     "answers": [
-      "stand-ups"
+      "Location: United Kingdom /"
     ],
-    "memory_id": 10
+    "memory_id": [
+      11
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Maria.",
+    "question": "What specific detail is remembered about Joan FH Pando related to Job title: Chief Technology? (variant 3)",
     "answers": [
-      "liked the answer"
+      "Sender: LinkedIn Job Alerts"
     ],
-    "memory_id": 10
+    "memory_id": [
+      11
+    ],
+    "type": "single"
   },
   {
-    "question": "What do we know about Juan from their recent activity?",
+    "question": "What specific detail is remembered about Joan FH Pando related to Listing: Chief Technology Officer?",
     "answers": [
-      "Juan played an AI quiz for 15 minutes and scored 9/10."
+      "30+ new jobs match"
     ],
-    "memory_id": 11
+    "memory_id": [
+      12
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to 30+ new jobs match?",
     "answers": [
-      "Artificial Intelligence"
+      "Listing: Chief Technology Officer"
     ],
-    "memory_id": 11
+    "memory_id": [
+      12
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to 30+ new jobs match? (variant 2)",
     "answers": [
-      "15 minutes"
+      "Listing: Co-Founder (Remote) —"
     ],
-    "memory_id": 11
+    "memory_id": [
+      12
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to 30+ new jobs match? (variant 3)",
     "answers": [
-      "9 out of 10"
+      "Source: LinkedIn Job Alerts"
     ],
-    "memory_id": 11
+    "memory_id": [
+      12,
+      14,
+      22,
+      26,
+      38,
+      58,
+      60,
+      62,
+      63,
+      65,
+      66,
+      67
+    ],
+    "type": "multi"
   },
   {
-    "question": "What do we know about Juan from their recent activity?",
+    "question": "What specific detail is remembered about Joan FH Pando related to App name: 'French Revolution?",
     "answers": [
-      "Juan is interested in electric vehicles and compared LFP vs NMC batteries for cold-weather range."
+      "mini_app_id: 5ac2a37d-f2b8-4971-a245-6e62c4b3de54"
     ],
-    "memory_id": 12
+    "memory_id": [
+      13
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to mini_app_id: 5ac2a37d-f2b8-4971-a245-6e62c4b3de54?",
     "answers": [
-      "electric vehicles"
+      "App name: 'French Revolution"
     ],
-    "memory_id": 12
+    "memory_id": [
+      13
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to mini_app_id: 5ac2a37d-f2b8-4971-a245-6e62c4b3de54? (variant 2)",
     "answers": [
-      "LFP vs NMC batteries"
+      "Coverage: 1789–1799"
     ],
-    "memory_id": 12
+    "memory_id": [
+      13
+    ],
+    "type": "single"
   },
   {
-    "question": "Name one specific fact about Juan.",
+    "question": "What specific detail is remembered about Joan FH Pando related to mini_app_id: 5ac2a37d-f2b8-4971-a245-6e62c4b3de54? (variant 3)",
     "answers": [
-      "cold-weather range"
+      "User attention: 110s (22"
     ],
-    "memory_id": 12
+    "memory_id": [
+      13
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job: Principal Robotics AI/ML?",
+    "answers": [
+      "Job: AI Architect —"
+    ],
+    "memory_id": [
+      14
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job: AI Architect —?",
+    "answers": [
+      "Job: Principal Robotics AI/ML"
+    ],
+    "memory_id": [
+      14
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Sender: cord (update@cord.co)?",
+    "answers": [
+      "Position: Full Stack Software"
+    ],
+    "memory_id": [
+      15
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Position: Full Stack Software?",
+    "answers": [
+      "Sender: cord (update@cord.co)"
+    ],
+    "memory_id": [
+      15
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Position: Full Stack Software? (variant 2)",
+    "answers": [
+      "Notified as 'new position"
+    ],
+    "memory_id": [
+      15
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to bloodhound tracked a man?",
+    "answers": [
+      "'The World of Wonders'"
+    ],
+    "memory_id": [
+      16
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to 'The World of Wonders'?",
+    "answers": [
+      "bloodhound tracked a man"
+    ],
+    "memory_id": [
+      16
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to 'The World of Wonders'? (variant 2)",
+    "answers": [
+      "user attention: 11 attention_time_feed"
+    ],
+    "memory_id": [
+      16
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Consulate credentials given: RE202101622167?",
+    "answers": [
+      "User reported error with"
+    ],
+    "memory_id": [
+      17
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to User reported error with?",
+    "answers": [
+      "Consulate credentials given: RE202101622167"
+    ],
+    "memory_id": [
+      17
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to User reported error with? (variant 2)",
+    "answers": [
+      "Passport fee: \u0000A326.35 and"
+    ],
+    "memory_id": [
+      17
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Profile: Joan-Hurtado?",
+    "answers": [
+      "Sender: ResearchGate (no-reply@researchgatemail.net)"
+    ],
+    "memory_id": [
+      18
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Sender: ResearchGate (no-reply@researchgatemail.net)?",
+    "answers": [
+      "Profile: Joan-Hurtado"
+    ],
+    "memory_id": [
+      18
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Sender: ResearchGate (no-reply@researchgatemail.net)? (variant 2)",
+    "answers": [
+      "Weekly report link referencing"
+    ],
+    "memory_id": [
+      18
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Company: Motability Operations Ltd?",
+    "answers": [
+      "Role: AI Platform Lead"
+    ],
+    "memory_id": [
+      19
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Role: AI Platform Lead?",
+    "answers": [
+      "Company: Motability Operations Ltd"
+    ],
+    "memory_id": [
+      19
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Role: AI Platform Lead? (variant 2)",
+    "answers": [
+      "Location: Edinburgh"
+    ],
+    "memory_id": [
+      19,
+      38,
+      48
+    ],
+    "type": "multi"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Junior Data Scientist salary:?",
+    "answers": [
+      "3 new Deep Learning"
+    ],
+    "memory_id": [
+      20
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to 3 new Deep Learning?",
+    "answers": [
+      "Junior Data Scientist salary:"
+    ],
+    "memory_id": [
+      20
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to 3 new Deep Learning? (variant 2)",
+    "answers": [
+      "Master's degree required for"
+    ],
+    "memory_id": [
+      20
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to 55s attention time across?",
+    "answers": [
+      "Viewed wetsuit drying content"
+    ],
+    "memory_id": [
+      21
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed wetsuit drying content?",
+    "answers": [
+      "55s attention time across"
+    ],
+    "memory_id": [
+      21
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed wetsuit drying content? (variant 2)",
+    "answers": [
+      "Advice: rinse with fresh"
+    ],
+    "memory_id": [
+      21
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed wetsuit drying content? (variant 3)",
+    "answers": [
+      "Advice: avoid direct sunlight/heat;"
+    ],
+    "memory_id": [
+      21
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to AI Security Researcher —?",
+    "answers": [
+      "Senior Machine Learning Engineer"
+    ],
+    "memory_id": [
+      22
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Senior Machine Learning Engineer?",
+    "answers": [
+      "AI Security Researcher —"
+    ],
+    "memory_id": [
+      22
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to 50s attention time across?",
+    "answers": [
+      "Viewed tropical-forests threat content"
+    ],
+    "memory_id": [
+      23
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed tropical-forests threat content?",
+    "answers": [
+      "50s attention time across"
+    ],
+    "memory_id": [
+      23
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed tropical-forests threat content? (variant 2)",
+    "answers": [
+      "Primary drivers noted: soy"
+    ],
+    "memory_id": [
+      23
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed tropical-forests threat content? (variant 3)",
+    "answers": [
+      "Climate change and biodiversity"
+    ],
+    "memory_id": [
+      23
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Host: Nina Kudryashova; Speaker:?",
+    "answers": [
+      "IML Workshop — 24"
+    ],
+    "memory_id": [
+      24
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to IML Workshop — 24?",
+    "answers": [
+      "Host: Nina Kudryashova; Speaker:"
+    ],
+    "memory_id": [
+      24
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to IML Workshop — 24? (variant 2)",
+    "answers": [
+      "Room IF, G.03; pizza"
+    ],
+    "memory_id": [
+      24
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Source: Zoopla Property Insights?",
+    "answers": [
+      "Address referenced: 12 Torrance"
+    ],
+    "memory_id": [
+      25
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Address referenced: 12 Torrance?",
+    "answers": [
+      "Source: Zoopla Property Insights"
+    ],
+    "memory_id": [
+      25
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Address referenced: 12 Torrance? (variant 2)",
+    "answers": [
+      "Content: local sold/for-sale listings"
+    ],
+    "memory_id": [
+      25
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to AI/ML Engineer — hackajob?",
+    "answers": [
+      "Applied AI & ML"
+    ],
+    "memory_id": [
+      26
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Applied AI & ML?",
+    "answers": [
+      "AI/ML Engineer — hackajob"
+    ],
+    "memory_id": [
+      26
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to User attention: 11 attention?",
+    "answers": [
+      "2013 NA LCS Summer"
+    ],
+    "memory_id": [
+      27
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to 2013 NA LCS Summer?",
+    "answers": [
+      "User attention: 11 attention"
+    ],
+    "memory_id": [
+      27,
+      29
+    ],
+    "type": "multi"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to 2013 NA LCS Summer? (variant 2)",
+    "answers": [
+      "Feed view count: 1"
+    ],
+    "memory_id": [
+      27
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Characters: Bram and Moira?",
+    "answers": [
+      "Title: Brownies - Story"
+    ],
+    "memory_id": [
+      28
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Title: Brownies - Story?",
+    "answers": [
+      "Characters: Bram and Moira"
+    ],
+    "memory_id": [
+      28
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Title: Brownies - Story? (variant 2)",
+    "answers": [
+      "Setting: Stonefield Cottage"
+    ],
+    "memory_id": [
+      28
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Title: Brownies - Story? (variant 3)",
+    "answers": [
+      "User interactions: 3 views,"
+    ],
+    "memory_id": [
+      28
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Nikon Z8 strengths: fast?",
+    "answers": [
+      "Highlighted camera: Nikon Z8"
+    ],
+    "memory_id": [
+      29
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Highlighted camera: Nikon Z8?",
+    "answers": [
+      "Nikon Z8 strengths: fast"
+    ],
+    "memory_id": [
+      29
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Key concerns: privacy, consumer?",
+    "answers": [
+      "Topic: challenges of hyper-personalization"
+    ],
+    "memory_id": [
+      30
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: challenges of hyper-personalization?",
+    "answers": [
+      "Key concerns: privacy, consumer"
+    ],
+    "memory_id": [
+      30
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: challenges of hyper-personalization? (variant 2)",
+    "answers": [
+      "Engagement: viewed 2 times,"
+    ],
+    "memory_id": [
+      30
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Format: Instagram-style carousel illustrating?",
+    "answers": [
+      "Topic: Chinese rice-paper made"
+    ],
+    "memory_id": [
+      31
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: Chinese rice-paper made?",
+    "answers": [
+      "Format: Instagram-style carousel illustrating"
+    ],
+    "memory_id": [
+      31
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: Chinese rice-paper made? (variant 2)",
+    "answers": [
+      "Engagement: viewed 4 times"
+    ],
+    "memory_id": [
+      31
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Recipient: Joan Figuerola Hurtado?",
+    "answers": [
+      "Job alert for 'Chief"
+    ],
+    "memory_id": [
+      32
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Recipient: Joan Figuerola Hurtado? (variant 2)",
+    "answers": [
+      "Example listing: Director of"
+    ],
+    "memory_id": [
+      32
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Recommended foods: salmon, trout,?",
+    "answers": [
+      "34 engagements on 2025-12-09"
+    ],
+    "memory_id": [
+      33
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to 34 engagements on 2025-12-09?",
+    "answers": [
+      "Recommended foods: salmon, trout,"
+    ],
+    "memory_id": [
+      33
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to 34 engagements on 2025-12-09? (variant 2)",
+    "answers": [
+      "Highlighted berries, especially blueberries,"
+    ],
+    "memory_id": [
+      33
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to YouTube URL/id: mPBaJMPK9Sg?",
+    "answers": [
+      "Video title: '6 Japanese"
+    ],
+    "memory_id": [
+      34
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Video title: '6 Japanese?",
+    "answers": [
+      "YouTube URL/id: mPBaJMPK9Sg"
+    ],
+    "memory_id": [
+      34
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Video title: '6 Japanese? (variant 2)",
+    "answers": [
+      "Viewed on 2026-01-31 22:00"
+    ],
+    "memory_id": [
+      34
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Attention: 11 events totaling?",
+    "answers": [
+      "Viewed: 2025-12-27 10:00"
+    ],
+    "memory_id": [
+      35
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed: 2025-12-27 10:00?",
+    "answers": [
+      "Attention: 11 events totaling"
+    ],
+    "memory_id": [
+      35
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed: 2025-12-27 10:00? (variant 2)",
+    "answers": [
+      "Advice: verify original sources"
+    ],
+    "memory_id": [
+      35
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed: 2025-12-27 10:00? (variant 3)",
+    "answers": [
+      "Advice: confirm names/titles with"
+    ],
+    "memory_id": [
+      35
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed: 2025-12-27 10:00? (variant 4)",
+    "answers": [
+      "Advice: cross-check multiple reputable"
+    ],
+    "memory_id": [
+      35
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to MyRewards available balance: £0.00?",
+    "answers": [
+      "Partial postcode displayed: 8ES"
+    ],
+    "memory_id": [
+      36
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Partial postcode displayed: 8ES?",
+    "answers": [
+      "MyRewards available balance: £0.00"
+    ],
+    "memory_id": [
+      36
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Partial postcode displayed: 8ES? (variant 2)",
+    "answers": [
+      "MyRewards pending balance: £5.00"
+    ],
+    "memory_id": [
+      36
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Partial postcode displayed: 8ES? (variant 3)",
+    "answers": [
+      "Sender: Royal Bank MyRewards"
+    ],
+    "memory_id": [
+      36
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Contact named: Murray, Head?",
+    "answers": [
+      "Provider: Penfold (workplacesupport@getpenfold.com)"
+    ],
+    "memory_id": [
+      37
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Provider: Penfold (workplacesupport@getpenfold.com)?",
+    "answers": [
+      "Contact named: Murray, Head"
+    ],
+    "memory_id": [
+      37
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Provider: Penfold (workplacesupport@getpenfold.com)? (variant 2)",
+    "answers": [
+      "Employer plan: Wordsmith Ai"
+    ],
+    "memory_id": [
+      37
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Provider: Penfold (workplacesupport@getpenfold.com)? (variant 3)",
+    "answers": [
+      "Action: invitation to combine"
+    ],
+    "memory_id": [
+      37
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Source: LinkedIn Job Alerts?",
+    "answers": [
+      "Company: Alignerr"
+    ],
+    "memory_id": [
+      38
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Source: LinkedIn Job Alerts? (variant 2)",
+    "answers": [
+      "Job titles: Computer Engineering"
+    ],
+    "memory_id": [
+      38
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Total attention_time_feed: ~55s (11?",
+    "answers": [
+      "Two separate views (2025-12-09"
+    ],
+    "memory_id": [
+      39
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Two separate views (2025-12-09?",
+    "answers": [
+      "Total attention_time_feed: ~55s (11"
+    ],
+    "memory_id": [
+      39
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Two separate views (2025-12-09? (variant 2)",
+    "answers": [
+      "Quote: Louis L'Amour —"
+    ],
+    "memory_id": [
+      39
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to From: Edinburgh Napier University?",
+    "answers": [
+      "Subject: The Red Triangle"
+    ],
+    "memory_id": [
+      40
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Subject: The Red Triangle?",
+    "answers": [
+      "From: Edinburgh Napier University"
+    ],
+    "memory_id": [
+      40
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Subject: The Red Triangle? (variant 2)",
+    "answers": [
+      "Announcement: Nominations open for"
+    ],
+    "memory_id": [
+      40
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Characteristics: glossy textures, nature-inspired?",
+    "answers": [
+      "Viewed: explanation of Frutiger"
+    ],
+    "memory_id": [
+      41
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed: explanation of Frutiger?",
+    "answers": [
+      "Characteristics: glossy textures, nature-inspired"
+    ],
+    "memory_id": [
+      41
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed: explanation of Frutiger? (variant 2)",
+    "answers": [
+      "Engagement: ~55s attention across"
+    ],
+    "memory_id": [
+      41
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Speaker: Mohan Sridharan —?",
+    "answers": [
+      "Event: Weekly IPAB workshop"
+    ],
+    "memory_id": [
+      42
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Event: Weekly IPAB workshop?",
+    "answers": [
+      "Speaker: Mohan Sridharan —"
+    ],
+    "memory_id": [
+      42
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Event: Weekly IPAB workshop? (variant 2)",
+    "answers": [
+      "Sender: Informatics Institute News"
+    ],
+    "memory_id": [
+      42
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Listing: Deloitte — Artificial?",
+    "answers": [
+      "Job alert: 'ai engineer'"
+    ],
+    "memory_id": [
+      43
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job alert: 'ai engineer'?",
+    "answers": [
+      "Listing: Deloitte — Artificial"
+    ],
+    "memory_id": [
+      43
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job alert: 'ai engineer'? (variant 2)",
+    "answers": [
+      "Salary mention: AI Engineer"
+    ],
+    "memory_id": [
+      43
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Viewed: 2026-02-15 10:00 (55s?",
+    "answers": [
+      "URL: http://whyopenresearch.org/oaquotes"
+    ],
+    "memory_id": [
+      44
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to URL: http://whyopenresearch.org/oaquotes?",
+    "answers": [
+      "Viewed: 2026-02-15 10:00 (55s"
+    ],
+    "memory_id": [
+      44
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to URL: http://whyopenresearch.org/oaquotes? (variant 2)",
+    "answers": [
+      "Creators noted: Electronic Frontier"
+    ],
+    "memory_id": [
+      44
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to URL: http://whyopenresearch.org/oaquotes? (variant 3)",
+    "answers": [
+      "License: CC BY 3.0"
+    ],
+    "memory_id": [
+      44
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to URL: http://whyopenresearch.org/oaquotes? (variant 4)",
+    "answers": [
+      "Context: International Open Access"
+    ],
+    "memory_id": [
+      44
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Correct answer example: 'Mayonaka?",
+    "answers": [
+      "Topic: city pop music"
+    ],
+    "memory_id": [
+      45
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: city pop music?",
+    "answers": [
+      "Correct answer example: 'Mayonaka"
+    ],
+    "memory_id": [
+      45
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: city pop music? (variant 2)",
+    "answers": [
+      "Viewed twice: 2025-12-21 22:00"
+    ],
+    "memory_id": [
+      45
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: city pop music? (variant 3)",
+    "answers": [
+      "Action counts: view_feed: 2"
+    ],
+    "memory_id": [
+      45
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Example work cited: 'The?",
+    "answers": [
+      "Topic: modern interpretations of"
+    ],
+    "memory_id": [
+      46
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: modern interpretations of?",
+    "answers": [
+      "Example work cited: 'The"
+    ],
+    "memory_id": [
+      46
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: modern interpretations of? (variant 2)",
+    "answers": [
+      "Engagement: first seen 2025-12-04,"
+    ],
+    "memory_id": [
+      46
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Specific findings: brain insulin?",
+    "answers": [
+      "Topic: glucose metabolism issues"
+    ],
+    "memory_id": [
+      47
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: glucose metabolism issues?",
+    "answers": [
+      "Specific findings: brain insulin"
+    ],
+    "memory_id": [
+      47
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: glucose metabolism issues? (variant 2)",
+    "answers": [
+      "Engagement: 2025-12-09, attention_time_feed 55s"
+    ],
+    "memory_id": [
+      47
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Location: Edinburgh?",
+    "answers": [
+      "Inviter: Greg Thomson, Software"
+    ],
+    "memory_id": [
+      48
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Inviter: Greg Thomson, Software?",
+    "answers": [
+      "4 connections in common;"
+    ],
+    "memory_id": [
+      48
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Assistant output title: \"Origins?",
+    "answers": [
+      "Thread created: 2026-02-15 (user"
+    ],
+    "memory_id": [
+      49
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Thread created: 2026-02-15 (user?",
+    "answers": [
+      "Assistant output title: \"Origins"
+    ],
+    "memory_id": [
+      49
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Thread created: 2026-02-15 (user? (variant 2)",
+    "answers": [
+      "Content references: ancient pagan"
+    ],
+    "memory_id": [
+      49
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Subject: The Sequence Knowledge?",
+    "answers": [
+      "Sender: TheSequence <thesequence@substack.com>"
+    ],
+    "memory_id": [
+      50
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Sender: TheSequence <thesequence@substack.com>?",
+    "answers": [
+      "Subject: The Sequence Knowledge"
+    ],
+    "memory_id": [
+      50
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Sender: TheSequence <thesequence@substack.com>? (variant 2)",
+    "answers": [
+      "Mentions model-free RL and"
+    ],
+    "memory_id": [
+      50
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Organiser: Lola Louise Leach?",
+    "answers": [
+      "Weekly event: Friday 20:00–21:00"
+    ],
+    "memory_id": [
+      51
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Weekly event: Friday 20:00–21:00?",
+    "answers": [
+      "Organiser: Lola Louise Leach"
+    ],
+    "memory_id": [
+      51
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Weekly event: Friday 20:00–21:00? (variant 2)",
+    "answers": [
+      "Guest: Joan FH; attendance"
+    ],
+    "memory_id": [
+      51
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Reports to Experian and?",
+    "answers": [
+      "Klarna reports BNPL repayment"
+    ],
+    "memory_id": [
+      52
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Klarna reports BNPL repayment?",
+    "answers": [
+      "Reports to Experian and"
+    ],
+    "memory_id": [
+      52
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Klarna reports BNPL repayment? (variant 2)",
+    "answers": [
+      "Soft credit check for"
+    ],
+    "memory_id": [
+      52
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Location: room G.03?",
+    "answers": [
+      "Date/time: Monday 26 January,"
+    ],
+    "memory_id": [
+      53
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Date/time: Monday 26 January,?",
+    "answers": [
+      "Location: room G.03"
+    ],
+    "memory_id": [
+      53
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Date/time: Monday 26 January,? (variant 2)",
+    "answers": [
+      "Speaker: Richard Grisenthwaite, EVP"
+    ],
+    "memory_id": [
+      53
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: custom, machine-enforceable policies?",
+    "answers": [
+      "Event: webinar on February"
+    ],
+    "memory_id": [
+      54
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Event: webinar on February?",
+    "answers": [
+      "Topic: custom, machine-enforceable policies"
+    ],
+    "memory_id": [
+      54
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Event: webinar on February? (variant 2)",
+    "answers": [
+      "Sender: Turing Post (turingpost@mail.beehiiv.com)"
+    ],
+    "memory_id": [
+      54
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Hit song: 'Mayonaka no?",
+    "answers": [
+      "Miki Matsubara born 28"
+    ],
+    "memory_id": [
+      55
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Miki Matsubara born 28?",
+    "answers": [
+      "Hit song: 'Mayonaka no"
+    ],
+    "memory_id": [
+      55
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Miki Matsubara born 28? (variant 2)",
+    "answers": [
+      "From Osaka; grew up"
+    ],
+    "memory_id": [
+      55
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Example: Full Stack Applied?",
+    "answers": [
+      "Job alert for AI"
+    ],
+    "memory_id": [
+      56
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job alert for AI?",
+    "answers": [
+      "Example: Full Stack Applied"
+    ],
+    "memory_id": [
+      56
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job alert for AI? (variant 2)",
+    "answers": [
+      "Example: AI Software Engineer"
+    ],
+    "memory_id": [
+      56
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to LED lighting lasts up?",
+    "answers": [
+      "LEDs use at least"
+    ],
+    "memory_id": [
+      57
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to LEDs use at least?",
+    "answers": [
+      "LED lighting lasts up"
+    ],
+    "memory_id": [
+      57
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to LEDs use at least? (variant 2)",
+    "answers": [
+      "Average commercial office building"
+    ],
+    "memory_id": [
+      57
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Location: Glasgow?",
+    "answers": [
+      "AI Engineer role at"
+    ],
+    "memory_id": [
+      58
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to AI Engineer role at?",
+    "answers": [
+      "Location: Glasgow"
+    ],
+    "memory_id": [
+      58
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to AI Engineer role at? (variant 2)",
+    "answers": [
+      "Email recipient: joanfihu@gmail.com"
+    ],
+    "memory_id": [
+      58,
+      60
+    ],
+    "type": "multi"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to User asked about tips?",
+    "answers": [
+      "Thread created 2026-01-18"
+    ],
+    "memory_id": [
+      59
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Thread created 2026-01-18?",
+    "answers": [
+      "User asked about tips"
+    ],
+    "memory_id": [
+      59
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Thread created 2026-01-18? (variant 2)",
+    "answers": [
+      "Key recommendations: map user"
+    ],
+    "memory_id": [
+      59
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Roles: Machine Learning Engineer,?",
+    "answers": [
+      "Alignerr job(s) in Edinburgh"
+    ],
+    "memory_id": [
+      60
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Alignerr job(s) in Edinburgh?",
+    "answers": [
+      "Roles: Machine Learning Engineer,"
+    ],
+    "memory_id": [
+      60
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Character: Erik?",
+    "answers": [
+      "Title: Skogsrået - Story"
+    ],
+    "memory_id": [
+      61
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Title: Skogsrået - Story?",
+    "answers": [
+      "Character: Erik"
+    ],
+    "memory_id": [
+      61
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Title: Skogsrået - Story? (variant 2)",
+    "answers": [
+      "Setting: Black Pine Forest"
+    ],
+    "memory_id": [
+      61
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Title: Skogsrået - Story? (variant 3)",
+    "answers": [
+      "Skogsrået described with fox"
+    ],
+    "memory_id": [
+      61
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Title: Skogsrået - Story? (variant 4)",
+    "answers": [
+      "Viewed 2026-02-04 (55s attention)"
+    ],
+    "memory_id": [
+      61
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Listed contact/name: Russell Tobin?",
+    "answers": [
+      "Job title: Agentic AI"
+    ],
+    "memory_id": [
+      62
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job title: Agentic AI?",
+    "answers": [
+      "Listed contact/name: Russell Tobin"
+    ],
+    "memory_id": [
+      62
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job title: Agentic AI? (variant 2)",
+    "answers": [
+      "Location: United Kingdom"
+    ],
+    "memory_id": [
+      62
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job title: Agentic AI? (variant 3)",
+    "answers": [
+      "User has job alert"
+    ],
+    "memory_id": [
+      62
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job alert for machine? (variant 4)",
+    "answers": [
+      "Role: Artificial Intelligence Engineer"
+    ],
+    "memory_id": [
+      63
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job alert for machine? (variant 5)",
+    "answers": [
+      "Role: Senior Data Scientist"
+    ],
+    "memory_id": [
+      63
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job alert for machine? (variant 6)",
+    "answers": [
+      "Location focus: Edinburgh /"
+    ],
+    "memory_id": [
+      63,
+      67
+    ],
+    "type": "multi"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Topic: continual fine tuning?",
+    "answers": [
+      "User question date: 2026-02-21"
+    ],
+    "memory_id": [
+      64
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to User question date: 2026-02-21?",
+    "answers": [
+      "Topic: continual fine tuning"
+    ],
+    "memory_id": [
+      64
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to User question date: 2026-02-21? (variant 2)",
+    "answers": [
+      "Key concept: sequential fine-tuning"
+    ],
+    "memory_id": [
+      64
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to User question date: 2026-02-21? (variant 3)",
+    "answers": [
+      "Referenced sources: Eyelevel.ai, Premai.io"
+    ],
+    "memory_id": [
+      64
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to User question date: 2026-02-21? (variant 4)",
+    "answers": [
+      "Thread message count: 2"
+    ],
+    "memory_id": [
+      64
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Company: Version 1 (Edinburgh)?",
+    "answers": [
+      "Job title listed: AI"
+    ],
+    "memory_id": [
+      65
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job title listed: AI?",
+    "answers": [
+      "Company: Version 1 (Edinburgh)"
+    ],
+    "memory_id": [
+      65
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job title listed: AI? (variant 2)",
+    "answers": [
+      "Also listed: Precision Medicine"
+    ],
+    "memory_id": [
+      65
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job title listed: AI? (variant 3)",
+    "answers": [
+      "Location focus: Edinburgh"
+    ],
+    "memory_id": [
+      65
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job title: Gen AI?",
+    "answers": [
+      "Job title: AI Engineer"
+    ],
+    "memory_id": [
+      66
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job title: AI Engineer?",
+    "answers": [
+      "Job title: Gen AI"
+    ],
+    "memory_id": [
+      66
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job title: AI Engineer? (variant 2)",
+    "answers": [
+      "Location focus: United Kingdom"
+    ],
+    "memory_id": [
+      66
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Job title: AI Engineer? (variant 3)",
+    "answers": [
+      "User receives multiple ML/AI"
+    ],
+    "memory_id": [
+      66
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Role: Senior Software Engineer?",
+    "answers": [
+      "Role: Generative Games Engineer"
+    ],
+    "memory_id": [
+      67
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Role: Generative Games Engineer?",
+    "answers": [
+      "Role: Senior Software Engineer"
+    ],
+    "memory_id": [
+      67
+    ],
+    "type": "single"
+  },
+  {
+    "question": "What specific detail is remembered about Joan FH Pando related to Role: Generative Games Engineer? (variant 2)",
+    "answers": [
+      "Indicates interest in AI"
+    ],
+    "memory_id": [
+      67
+    ],
+    "type": "single"
   }
 ]

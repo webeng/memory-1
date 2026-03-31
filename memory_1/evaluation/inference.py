@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-from memory_1.config import OUTPUT_DIR
+from memory_1.config import GEMMA_3_PRESETS, GEMMA_PRESET, OUTPUT_DIR
 from memory_1.data.loaders import load_kaggle_data, load_qa_pairs
 from memory_1.retrieval.embeddings import get_bert_embeddings
 from memory_1.retrieval.colbert import colbert_reranker
@@ -14,35 +14,53 @@ from memory_1.retrieval.retriever import retriever
 INVALID_ANSWER_CUES = ["the passage does not", "i cannot", "context does not", "cannot be"]
 
 
+def _is_gemma3_preset(preset: str) -> bool:
+    """True if preset is a Gemma 3 model (uses keras_hub)."""
+    return preset.strip() in GEMMA_3_PRESETS
+
+
 def _load_gemma(
     base_only: bool = False,
     checkpoint_path: Path | str | None = None,
     *,
+    preset: str | None = None,
     dtype: str = "bfloat16",
     enable_lora: bool = True,
     lora_rank: int = 4,
 ) -> Any:
     """Load Gemma: base preset, optionally load fine-tuned checkpoint.
 
-    Uses bfloat16 by default to reduce GPU memory. Matches kaggle-docs-qa: PyTorch
-    backend + XLA mem fraction; optional LoRA (freezes backbone, adds adapters).
+    Uses config.GEMMA_PRESET (or env GEMMA_PRESET). Supports Gemma 2 (keras_nlp)
+    and Gemma 3 (keras_hub, e.g. gemma3_instruct_4b_text). Uses bfloat16 by default.
     """
     import os
-    # Must be set before first keras/keras_nlp import (matches kaggle-docs-qa notebook)
     os.environ["KERAS_BACKEND"] = "torch"
     os.environ.setdefault("XLA_PYTHON_CLIENT_MEM_FRACTION", "1.00")
-    import keras_nlp
-    gemma_lm = keras_nlp.models.GemmaCausalLM.from_preset(
-        "gemma_instruct_2b_en",
-        dtype=dtype,
-    )
-    if enable_lora:
-        gemma_lm.backbone.enable_lora(rank=lora_rank)
+    preset = preset or GEMMA_PRESET
+
+    if _is_gemma3_preset(preset):
+        import keras_hub
+        gemma_lm = keras_hub.models.Gemma3CausalLM.from_preset(preset, dtype=dtype)
+        if enable_lora:
+            gemma_lm.backbone.enable_lora(rank=lora_rank)
+    else:
+        import keras_nlp
+        gemma_lm = keras_nlp.models.GemmaCausalLM.from_preset(preset, dtype=dtype)
+        if enable_lora:
+            gemma_lm.backbone.enable_lora(rank=lora_rank)
+
     if not base_only and checkpoint_path:
         path = Path(checkpoint_path)
         if path.exists():
-            gemma_lm.load(str(path))
+            gemma_lm.load_weights(str(path))
     return gemma_lm
+
+
+def _trunc(s: str, max_len: int = 60) -> str:
+    s = (s or "").strip()
+    if len(s) <= max_len:
+        return s
+    return s[: max_len - 3].rstrip() + "..."
 
 
 def run_qa_inference(
@@ -50,6 +68,8 @@ def run_qa_inference(
     gemma_lm: Any = None,
     checkpoint_path: Path | str | None = None,
     max_samples: int | None = None,
+    *,
+    verbose: bool = True,
 ) -> list[dict]:
     """Run Gemma on QA pairs (no RAG). For memory recall and control set evaluation.
 
@@ -57,9 +77,12 @@ def run_qa_inference(
     gemma_lm: optional pre-loaded model; if None, loads base or checkpoint_path.
     checkpoint_path: if set and gemma_lm is None, load this checkpoint after base.
     max_samples: cap number of samples (None = all).
+    verbose: if True, log one line per sample (question, prediction, refs, exact/contains).
 
     Returns list of {question, ground_truths, predicted_answer}.
     """
+    from memory_1.evaluation.metrics import contains_match, exact_match
+
     data = [s for s in qa_data if "question" in s and "answers" in s]
     if max_samples is not None:
         data = data[:max_samples]
@@ -69,8 +92,9 @@ def run_qa_inference(
     if gemma_lm is None:
         gemma_lm = _load_gemma(base_only=(checkpoint_path is None), checkpoint_path=checkpoint_path)
 
+    n = len(data)
     predictions = []
-    for eval_sample in data:
+    for i, eval_sample in enumerate(data):
         x_instruction = (
             f"'{eval_sample['question']}' - Be concise with the answer. Ideally one sentence."
         )
@@ -78,14 +102,34 @@ def run_qa_inference(
         gemma_response = gemma_lm.generate(prompt, max_length=1024)
 
         if "Response:" not in gemma_response:
+            if verbose:
+                print(f"  [{i+1}/{n}] (no Response in output) Q: {_trunc(eval_sample['question'])}")
             continue
         y_predicted = gemma_response.split("Response:")[-1].strip()
 
-        predictions.append({
+        refs = list(eval_sample["answers"])
+        pred_dict = {
             "question": eval_sample["question"],
-            "ground_truths": list(eval_sample["answers"]),
+            "ground_truths": refs,
             "predicted_answer": y_predicted,
-        })
+        }
+        predictions.append(pred_dict)
+
+        if verbose:
+            em = exact_match(y_predicted, refs)
+            cont = contains_match(y_predicted, refs)
+            ref_str = ", ".join(refs[:3]) if refs else "—"
+            if len(refs) > 3:
+                ref_str += "..."
+            q_short = _trunc(eval_sample["question"], 50)
+            pred_short = _trunc(y_predicted, 50)
+            ref_short = _trunc(ref_str, 35)
+            print(f"  [{i+1}/{n}] Q: {q_short}")
+            print(f"         → Pred: {pred_short}")
+            print(f"         Refs: {ref_short}  |  exact={'Y' if em else 'N'}  contains={'Y' if cont else 'N'}")
+
+    if verbose and predictions:
+        print(f"  Done: {len(predictions)} predictions.")
     return predictions
 
 
@@ -106,12 +150,7 @@ def inference(
     evaluation_data = evaluation_data[:max_samples]
 
     if not gemma_lm:
-        import keras_nlp
-        gemma_lm = keras_nlp.models.GemmaCausalLM.from_preset("gemma_instruct_2b_en")
-        output_dir = OUTPUT_DIR
-        checkpoint = Path(output_dir) / "version_finetuned.keras"
-        if checkpoint.exists():
-            gemma_lm.load(str(checkpoint))
+        gemma_lm = _load_gemma(base_only=False, checkpoint_path=Path(OUTPUT_DIR) / "version_finetuned.keras")
 
     kaggle_data = load_kaggle_data()
     predictions = []

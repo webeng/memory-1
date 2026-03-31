@@ -33,7 +33,11 @@ def load_memory_logs(memory_logs_path: Path | None = None) -> list[str]:
 
 
 def load_eval_qa(eval_qa_path: Path | None = None) -> list[dict]:
-    """Load eval QA JSON (recall benchmark). Same shape as load_qa_pairs: [{question, answers}, ...]."""
+    """Load eval QA JSON (recall benchmark). Shape: [{question, answers, memory_id, type}, ...].
+
+    memory_id is a list of ints (memory IDs where this answer can be found).
+    type is "single" (one memory) or "multi" (multiple memories).
+    """
     path = eval_qa_path or get_eval_qa_path()
     if not path.exists():
         return []
@@ -53,7 +57,17 @@ def load_eval_qa(eval_qa_path: Path | None = None) -> list[dict]:
                 a = [a]
             elif not isinstance(a, list):
                 a = [a]
-            out.append({"question": q, "answers": a})
+            entry = {"question": q, "answers": a}
+            # Preserve memory_id (list) and type if present
+            mid = item.get("memory_id")
+            if mid is not None:
+                if isinstance(mid, int):
+                    mid = [mid]  # backwards compat: wrap single int
+                entry["memory_id"] = mid
+            qa_type = item.get("type")
+            if qa_type is not None:
+                entry["type"] = qa_type
+            out.append(entry)
     return out
 
 

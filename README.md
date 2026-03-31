@@ -7,7 +7,7 @@ Extracted from the [Kaggle notebook](https://www.kaggle.com/code/joanfihu/kaggle
 ## Features
 
 - **Data**: Load scraped Kaggle docs and QA pairs; chunk for pretraining and instruction tuning
-- **Models**: Gemma 2B instruction-tuned with LoRA (KerasNLP)
+- **Models**: Gemma 3 by default (270M instruct; Keras Hub). Gemma 2 (KerasNLP) also supported. Override with `GEMMA_PRESET`; see `memory_1.config.GEMMA_3_PRESETS` for all Gemma 3 presets (270M, 1B, 4B, 12B, 27B).
 - **Retrieval**: TF-IDF, Levenshtein, BERT cosine, ColBERT re-ranker
 - **Evaluation**: ColBERT similarity, optional LLM judge (Vertex AI Gemini)
 
@@ -45,11 +45,12 @@ Fine-tune Gemma on **user memory logs only**, then evaluate recall on QA derived
    - **From askpandi DB** (run from `askpandi_api` with `FLASK_ENV` and DB configured):
      ```bash
      python scripts/export_memory_experiment_data.py --output-dir /path/to/memory-1/data --include-control
+     python scripts/export_memory_experiment_data.py --output-dir /path/to/memory-1/data --limit 50 --include-control
      ```
-     Writes `memory_logs.jsonl`, `eval_qa.json`, and `control_qa.json`.
-   - **Demo data (no DB):** generate synthetic `memory_logs.jsonl` and `eval_qa.json`:
+     Writes `memory_logs.jsonl`, `eval_qa.json`, and `control_qa.json`. Use `--limit 50` to export 50 memories for eval. Eval QA produces **unique QA pairs** (max 4-word answers) in two types: **single** (answer in one memory) and **multi** (answer across multiple memories). Each `memory_id` is a list of IDs.
+   - **Demo data (no DB):** generate synthetic `memory_logs.jsonl` and `eval_qa.json` (short-answer eval, default 50 memories):
      ```bash
-     python scripts/generate_demo_memory_data.py --output-dir ./data --num-memories 15
+     python scripts/generate_demo_memory_data.py --output-dir ./data --num-memories 50
      ```
      Use with existing `data/control_qa.json` (or run askpandi export with `--control-only` to create it).
 
@@ -66,9 +67,16 @@ Fine-tune Gemma on **user memory logs only**, then evaluate recall on QA derived
 
    Metrics: **Accuracy** (EM after normalisation), **Token F1**, and **Forgetting Index** (control accuracy drop after FT).
 
-## GPU
+## GPU and model choice
 
-Gemma 2B fine-tuning needs ~9GB+ GPU memory. BERT embeddings can run on CPU.
+Default is **Gemma 3 270M instruct** (`gemma3_instruct_270m`). All Gemma 3 presets are in `memory_1.config.GEMMA_3_PRESETS` (270M, 1B, 4B, 12B, 27B; base/instruct and text-only or vision+text). Override with:
+
+```bash
+export GEMMA_PRESET=gemma3_instruct_4b_text   # e.g. 4B text-only instruct
+python scripts/run_pipeline.py baseline
+```
+
+For Gemma 2 2B use `GEMMA_PRESET=gemma_instruct_2b_en` (requires ~9GB+ GPU for fine-tuning). BERT embeddings can run on CPU.
 
 ## Running on Kaggle
 

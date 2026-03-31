@@ -2,6 +2,7 @@ numpy
 pandas
 keras>=3.0
 keras-nlp
+keras-hub
 torch
 transformers
 scipy

@@ -1,0 +1,7 @@
+# M1 / Apple Silicon: run memory experiment with MLX (Gemma 3 270M 4-bit)
+# Install: pip install -r requirements-m1.txt
+# For LoRA fine-tuning also: pip install "mlx-lm[train]"
+
+-r requirements.txt
+mlx
+mlx-lm
